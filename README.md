@@ -21,7 +21,7 @@
 ## Что умеет
 
 - Мастер новой схемы. Открываете картинку, и программа ведёт по шагам (фон, размер, раскладка, цвета, печать), на каждом уже выставлено то, что она советует.
-- 13 раскладок: соты и сетка, «Контуры + заливка» для рисунков линиями, «По областям» с ровными границами цветов, «Тесселяция» из плиток, кольца, спираль, подсолнух, лучи, гравюра, россыпь, поток и контуры.
+- 27 раскладок в трёх группах. Для рисунков линиями: «Контуры» и «Контуры + заливка». Мозаика: соты, сетка, «По областям» с ровными границами цветов, «Витраж», «Штриховка», «Тесселяция» из плиток, «Пиксельная мозаика», «Плотная россыпь» и другие. Узоры: «Полутон», «Перекрёстная штриховка», «Изолинии», волны, кольца, спираль, «Вихрь», «Мандала» и другие.
 - Несколько размеров страз в одной схеме (SS3-SS34): крупные ложатся на ровные места, мелкие на линии и детали.
 - Палитры настоящих страз, от смолы и бюджетного стекла до Preciosa и Swarovski, с ценами и подсчётом упаковок.
 - Цвета подбираются по тому, как схема выглядит издали. Соседние стразы смешиваются в нужный оттенок, поэтому картинка получается даже из небольшого числа цветов.
@@ -50,4 +50,4 @@ SHA-256 каждого установщика указан в описании �
 
 ---
 
-**English.** Strass Studio is a free offline Windows app that turns a photo or a drawing into a rhinestone template: 13 layouts, several stone sizes at once, palettes of real stones, a try-on preview and a print-ready PDF at exact scale. The interface is available in Russian and English. [Download the latest version](https://github.com/strass-studio/strass-studio/releases/latest/download/StrassStudio-setup.exe).
+**English.** Strass Studio is a free offline Windows app that turns a photo or a drawing into a rhinestone template: 27 layouts, several stone sizes at once, palettes of real stones, a try-on preview and a print-ready PDF at exact scale. The interface is available in Russian and English. [Download the latest version](https://github.com/strass-studio/strass-studio/releases/latest/download/StrassStudio-setup.exe).
